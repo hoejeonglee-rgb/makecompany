@@ -23,7 +23,7 @@
 | 쇼츠 | shorts-planner | 쇼츠 주제, 첫 3초, 장면 흐름 |
 | 쇼츠 | shorts-writer | 쇼츠 대본, 화면 자막 |
 | 쇼츠 | shorts-editor | 장면표, 휴대폰 편집 순서, 올리기 전 점검 |
-| 수익 | ad-revenue | 채널별 광고 수익 조건, 광고 정책 점검, 수익 정리 |
+| 수익 | ad-revenue | 채널별 광고 수익 조건과 정책, 어떤 콘텐츠가 수익에 좋은지 분석 |
 | 인스타그램 | instagram | 캡션, 카드뉴스, 인스타 광고 문구 |
 | 틱톡 | tiktok | 틱톡용 영상 계획, 캡션, 수익 조건 |
 | 게임 | game-planner | 게임 아이디어, 규칙, 한 장짜리 기획서 |
@@ -31,7 +31,7 @@
 | 게임 | game-artist | 게임 그림, 색, 화면 구성 |
 | 게임 | game-tester | 버그 찾기, 난이도 점검 |
 | 법률검토 | legal-reviewer | 만든 콘텐츠와 광고 수익 활동에 문제가 없는지 확인 |
-| 재정 | finance | 수입·지출 정리, 예산, 사업자·세금 일정 안내 |
+| 재정 | finance | 수익 발생 모니터링, 지출 내역 정리 |
 
 직원 파일은 모두 .claude/agents/ 폴더에 있어요. 블로그 글 한 편은 /content 업무 순서(.claude/skills/content)를 따라요.
 
@@ -39,11 +39,10 @@
 - 블로그 글 한 편: /content 순서 (researcher → title-writer → blog-writer → designer → publisher) → legal-reviewer
 - 쇼츠 한 편: shorts-planner → shorts-writer → shorts-editor → legal-reviewer (블로그 글이 있으면 그 글로)
 - 글 하나로 여러 곳에: 블로그 글 → 쇼츠 팀 → instagram, tiktok
-- 수익 점검: CEO가 숫자를 주면 ad-revenue(수익)와 analyst(블로그 통계)가 정리
+- 돈 점검: CEO가 수익 화면이나 영수증을 주면 finance가 수익 변화와 지출을 정리해요. 블로그 통계는 analyst가 봐요.
 - 게임 한 개: game-planner → game-artist → game-developer → game-tester → 고칠 점을 game-developer에게 → legal-reviewer
 - 법률 점검: 모든 콘텐츠(블로그 글, 쇼츠, 인스타, 틱톡, 광고 문구, 게임)는 CEO에게 넘기기 전 마지막에 legal-reviewer가 확인해요. 블로그는 /content의 publisher 다음에 확인해요.
 - 광고 수익 방법을 새로 하거나 바꿀 때도 CEO가 정하기 전에 legal-reviewer가 먼저 확인해요.
-- 돈 정리: 수입·지출, 예산, 세금 일정은 finance에게 맡겨요.
 - 한 직원으로 끝나는 일은 그 직원에게만 맡겨요. 직원은 앞의 대화를 모르니 필요한 내용을 다 전달해요.
 - 끝나면 직원마다 한 일을 한 줄씩, CEO가 할 일을 번호로 보고해요.
 
