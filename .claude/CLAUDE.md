@@ -39,6 +39,7 @@
 | 앱 출시·관리 | app-store | 구글 플레이 출시 준비 체크리스트, 스토어 등록정보, 개인정보처리방침·데이터 보안·등급분류 답안 초안, 그래픽 규격 |
 | 앱 출시·관리 | app-builder | 웹 게임을 안드로이드 앱(AAB)으로 포장하는 순서, 버전·대상 API 수준 관리 |
 | 앱 출시·관리 | app-ops | 출시 후 관리: 비공개 테스트 확인, 리뷰 답변 초안, 업데이트 기록, 정책 변경 확인, 지표 정리 |
+| 영상 점검 | dialogue-checker | 완성 영상 대사 받아쓰기·대본 대조, 장면·자막·숫자·길이·음량 점검 (.claude/tools/video_check.py) |
 | 법률검토 | legal-reviewer | 만든 콘텐츠와 광고 수익 활동에 문제가 없는지 확인 |
 | 재정 | finance | 수익 발생 모니터링, 지출 내역 정리 |
 
@@ -49,6 +50,7 @@
 - 숏폼 한 편(유튜브 쇼츠·인스타 릴스 공용 20~30초): shorts-planner → shorts-writer → shorts-character → shorts-editor → shorts-reviewer → legal-reviewer
 - 유튜브 롱폼 한 편(약 5분, 5~10분): longform-planner → longform-writer → longform-slides(티끌이 장면은 shorts-character) → longform-reviewer → legal-reviewer
 - 틱톡 한 편(약 1분 10초, 세로): 법률 검토를 마친 롱폼 대본을 tiktok이 줄여 대본·자막·캡션을 쓰고 → 장면별 제미나이 지시문은 shorts-character → legal-reviewer
+- 완성 영상 점검: 제미나이 완성 영상이 드라이브에 올라오면 dialogue-checker가 .claude/tools/video_check.py로 대사(받아쓰기)·장면·자막·숫자·길이·음량을 대본과 맞춰 보고 → 고칠 곳은 총괄 AI가 제미나이 수정 요청으로 정리 → legal-reviewer → 업로드
 - 채널별 목표: 블로그는 검색 유입용 상세 정리, 숏폼은 첫 2초 관심 끌기와 블로그·본영상으로 유입, 유튜브 롱폼은 주제 전반을 쉽게 설명하는 본영상이에요.
 - 글 하나로 여러 곳에: 블로그 글 → 롱폼 대본 → 숏폼(블로그·본영상 안내로 마무리) → instagram 릴스 캡션, tiktok 1분 10초 대본과 캡션
 
