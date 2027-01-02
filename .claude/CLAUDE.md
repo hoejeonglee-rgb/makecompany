@@ -14,6 +14,14 @@
 ## 직원 명부
 | 팀 | 직원 | 맡는 일 |
 |---|---|---|
+| 팀장 | blog-lead | 블로그(researcher·title-writer·blog-writer·designer·publisher·analyst) 팀장: 일 나누기·동시 투입 판단, 기준 확인, 법률 검토로 넘기기, 진행 보고(2027-01-02 신설) |
+| 팀장 | shorts-lead | 숏폼(shorts-planner·writer·character·editor·reviewer) 팀장: 일 나누기·동시 투입 판단, 기준 확인, 법률 검토로 넘기기, 진행 보고(2027-01-02 신설) |
+| 팀장 | longform-lead | 유튜브 롱폼(longform-planner·writer·slides·reviewer) 팀장: 일 나누기·동시 투입 판단, 기준 확인, 법률 검토로 넘기기, 진행 보고(2027-01-02 신설) |
+| 팀장 | channel-lead | 채널 운영(length-planner·instagram·tiktok·dialogue-checker) 팀장: 일 나누기·동시 투입 판단, 기준 확인, 법률 검토로 넘기기, 진행 보고(2027-01-02 신설) |
+| 팀장 | game-lead | 게임(game-planner·developer·artist·tester) 팀장: 일 나누기·동시 투입 판단, 기준 확인, 법률 검토로 넘기기, 진행 보고(2027-01-02 신설) |
+| 팀장 | drama-lead | 드라마(drama-planner·asset·storyboard·editor) 팀장: 일 나누기·동시 투입 판단, 기준 확인, 법률 검토로 넘기기, 진행 보고(2027-01-02 신설) |
+| 팀장 | app-lead | 앱 출시·관리(app-store·app-builder·app-ops) 팀장: 일 나누기·동시 투입 판단, 기준 확인, 법률 검토로 넘기기, 진행 보고(2027-01-02 신설) |
+| 팀장 | support-lead | 지원(feedback-merger·request-packager·ad-revenue·finance) 팀장: 일 나누기·동시 투입 판단, 기준 확인, 법률 검토로 넘기기, 진행 보고(2027-01-02 신설) |
 | 블로그 | researcher | 글감 5개 조사 |
 | 블로그·영상 | title-writer | 블로그·유튜브·틱톡 제목과 썸네일 문구(관심 끄는 제목, 사실 범위 안) |
 | 블로그 | blog-writer | 네이버 블로그 본문 |
@@ -56,6 +64,7 @@
 직원 파일은 모두 .claude/agents/ 폴더에 있어요. 블로그 글 한 편은 /content 업무 순서(.claude/skills/content)를 따라요.
 
 ## 일하는 순서
+- 팀장 체계(2027-01-02 CEO 요청): 총괄 AI → 팀장 → 팀 직원. 여러 직원이 이어서 하는 일은 그 팀 팀장에게 맡기면 팀장이 나누고, 기준을 확인하고, 법률 검토로 넘기고, 총괄 AI와 ops-tracker에게 진행을 보고해요. 한 직원으로 끝나는 일은 팀장 없이 바로 맡겨도 돼요. 법률검토(legal-prechecker·legal-reviewer)와 총괄 보좌(ops-tracker·result-checker)는 팀장 없이 총괄 AI가 직접 맡겨요. 법률 판단이 팀 사정에 흔들리지 않게 하려는 거예요.
 - 블로그 글 한 편: /content 순서 (researcher → title-writer → blog-writer → designer → publisher) → legal-reviewer
 - 영상 분량 정하기: 대본을 쓰기 전에 length-planner가 주제마다 롱폼·쇼츠·틱톡 분량 의견을 한 줄씩 내요(아침 주제 후보에 함께 붙여요). CEO가 따로 말하지 않으면 추천 분량으로 진행해요.
 - 숏폼 한 편(유튜브 쇼츠·인스타 릴스 공용, 기본 30초): shorts-planner → shorts-writer → shorts-character → shorts-editor → shorts-reviewer → legal-reviewer
