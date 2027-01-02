@@ -21,7 +21,7 @@
 | 팀장 | game-lead | 게임(game-planner·developer·artist·tester) 팀장: 일 나누기·동시 투입 판단, 기준 확인, 법률 검토로 넘기기, 진행 보고(2027-01-02 신설) |
 | 팀장 | drama-lead | 드라마(drama-planner·asset·storyboard·editor) 팀장: 일 나누기·동시 투입 판단, 기준 확인, 법률 검토로 넘기기, 진행 보고(2027-01-02 신설) |
 | 팀장 | app-lead | 앱 출시·관리(app-store·app-builder·app-ops) 팀장: 일 나누기·동시 투입 판단, 기준 확인, 법률 검토로 넘기기, 진행 보고(2027-01-02 신설) |
-| 팀장 | music-lead | 음악(music-supervisor·ai-composer·ai-lyricist·ai-vocal-producer) 팀장: 영상팀 음악 요청 나누기, music-legal 점검으로 넘기기, 진행 보고(2027-01-02 신설) |
+| 팀장 | music-lead | 음악(music-supervisor·ai-composer·ai-lyricist·ai-vocal-producer·가수 매니저 4명) 팀장: 영상팀 음악 요청 나누기, music-legal 점검으로 넘기기, 진행 보고(2027-01-02 신설) |
 | 팀장 | support-lead | 지원(feedback-merger·request-packager·ad-revenue·finance) 팀장: 일 나누기·동시 투입 판단, 기준 확인, 법률 검토로 넘기기, 진행 보고(2027-01-02 신설) |
 | 블로그 | researcher | 글감 5개 조사 |
 | 블로그·영상 | title-writer | 블로그·유튜브·틱톡 제목과 썸네일 문구(관심 끄는 제목, 사실 범위 안) |
@@ -57,6 +57,10 @@
 | 음악 | ai-composer | AI 음악 도구용 곡 구조·분위기·길이 지시문, 곡 버전 기록(2027-01-02 신설) |
 | 음악 | ai-lyricist | 회사 곡·가상 가수 노래 가사, 기존 곡 따라 하기 금지(2027-01-02 신설) |
 | 음악 | ai-vocal-producer | 회사만의 가상 가수 설정·목소리 기준, 실존 가수 흉내 금지(2027-01-02 신설) |
+| 음악(가수 매니저) | manager-male-solo | 남자 솔로 가상 가수 매니저: 콘셉트·외모·목소리 기준 지키기, 활동 계획·일정표, 음악팀·영상팀 요청 정리, 반응·성과 기록, music-lead에 보고(2027-01-02 신설) |
+| 음악(가수 매니저) | manager-female-solo | 여자 솔로 가상 가수 매니저: 콘셉트·외모·목소리 기준 지키기, 활동 계획·일정표, 음악팀·영상팀 요청 정리, 반응·성과 기록, music-lead에 보고(2027-01-02 신설) |
+| 음악(가수 매니저) | manager-male-trio | 남자 3인조 가상 가수 매니저: 콘셉트·외모·목소리 기준 지키기, 활동 계획·일정표, 음악팀·영상팀 요청 정리, 반응·성과 기록, music-lead에 보고(2027-01-02 신설) |
+| 음악(가수 매니저) | manager-female-trio | 여자 3인조 가상 가수 매니저: 콘셉트·외모·목소리 기준 지키기, 활동 계획·일정표, 음악팀·영상팀 요청 정리, 반응·성과 기록, music-lead에 보고(2027-01-02 신설) |
 | 영상 점검 | dialogue-checker | 완성 영상 대사 받아쓰기·대본 대조, 장면·자막·숫자·길이·음량 점검 (.claude/tools/video_check.py) |
 | 총괄 보좌 | ops-tracker | 슬랙 [듀엣] 글과 제미나이 게시판을 읽고 주제별 단계·[완료]·다음 차례를 한 표로 정리, 읽기만 함(2027-01-02 신설) |
 | 총괄 보좌 | result-checker | 피클 수정·제미나이 완성본·버드 임시저장·업로드 결과가 요청대로 됐는지 대조해 고칠 곳만 추림, 직접 고치거나 올리지 않음(2027-01-02 신설) |
@@ -77,6 +81,7 @@
 - 유튜브 롱폼 한 편(기본 5분): longform-planner → longform-writer → longform-slides(캐릭터 장면은 shorts-character) → longform-reviewer → legal-reviewer
 - 틱톡 한 편(기본 70초, 세로): 법률 검토를 마친 롱폼 대본을 tiktok이 줄여 대본·자막·캡션을 쓰고 → 장면별 제미나이 지시문은 shorts-character → legal-reviewer
 - 음악(2027-01-02 CEO 요청): 영상에 배경음·효과음·노래가 필요하면 영상팀 팀장(shorts-lead·longform-lead·channel-lead·drama-lead)이 장면표·길이·분위기·쓸 플랫폼을 총괄 AI를 거쳐 music-lead에게 넘겨요 → music-supervisor(있는 음원 고르기) 또는 ai-composer → ai-lyricist → ai-vocal-producer(새 곡) → music-legal 점검 → 영상 전체는 legal-reviewer. 출처·라이선스 기록이 없는 음악은 쓰지 않아요. 유료 음악 도구 결제, 새 서비스 가입, 음원 유통·저작권 단체 등록은 CEO가 정하고 직접 해요.
+- 가상 가수(2027-01-02 CEO 요청): 남자 솔로, 여자 솔로, 남자 3인조, 여자 3인조마다 매니저(manager-male-solo·manager-female-solo·manager-male-trio·manager-female-trio)가 붙어요. 매니저는 활동 계획과 요청을 정리해 music-lead에게 넘기고, music-lead가 음악팀·영상팀(총괄 AI를 거쳐)으로 나눠요. 가수 이름·모습·설정은 CEO가 확정해요.
 - 완성 영상 점검: 제미나이 완성 영상이 드라이브에 올라오면 dialogue-checker가 .claude/tools/video_check.py로 대사(받아쓰기)·장면·자막·숫자·길이·음량을 대본과 맞춰 보고 → 고칠 곳은 총괄 AI가 제미나이 수정 요청으로 정리 → legal-reviewer → 업로드
 - 움직이는 장면(2027-01-01 CEO 요청): 쇼츠·롱폼·틱톡 모두 캐릭터가 서서 차례로 설명하는 브리핑식이 아니라, 주제를 직접 겪고 실수하고 고치며 주고받는 이야기로 써요. 기준과 예시는 .claude/style/scene-direction.md예요.
 - 제목(2027-01-01 CEO 요청): 모든 채널 제목과 썸네일 문구는 title-writer가 숫자·반전·손해 경고·궁금증으로 관심을 끌게 쓰되, 내용에 없는 약속이나 과장은 쓰지 않아요.
