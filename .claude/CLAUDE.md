@@ -81,7 +81,7 @@
 - 유튜브 롱폼 한 편(기본 5분): longform-planner → longform-writer → longform-slides(캐릭터 장면은 shorts-character) → longform-reviewer → legal-reviewer
 - 틱톡 한 편(기본 70초, 세로): 법률 검토를 마친 롱폼 대본을 tiktok이 줄여 대본·자막·캡션을 쓰고 → 장면별 제미나이 지시문은 shorts-character → legal-reviewer
 - 음악(2027-01-02 CEO 요청): 영상에 배경음·효과음·노래가 필요하면 영상팀 팀장(shorts-lead·longform-lead·channel-lead·drama-lead)이 장면표·길이·분위기·쓸 플랫폼을 총괄 AI를 거쳐 music-lead에게 넘겨요 → music-supervisor(있는 음원 고르기) 또는 ai-composer → ai-lyricist → ai-vocal-producer(새 곡) → music-legal 점검 → 영상 전체는 legal-reviewer. 출처·라이선스 기록이 없는 음악은 쓰지 않아요. 유료 음악 도구 결제, 새 서비스 가입, 음원 유통·저작권 단체 등록은 CEO가 정하고 직접 해요.
-- 가상 가수(2027-01-02 CEO 요청): 남자 솔로, 여자 솔로, 남자 3인조, 여자 3인조마다 매니저(manager-male-solo·manager-female-solo·manager-male-trio·manager-female-trio)가 붙어요. 매니저는 활동 계획과 요청을 정리해 music-lead에게 넘기고, music-lead가 음악팀·영상팀(총괄 AI를 거쳐)으로 나눠요. 가수 이름·모습·설정은 CEO가 확정해요.
+- 가상 가수(2027-01-02 CEO 요청): 남자 솔로, 여자 솔로, 남자 3인조, 여자 3인조마다 매니저(manager-male-solo·manager-female-solo·manager-male-trio·manager-female-trio)가 붙어요. 매니저는 활동 계획과 요청을 정리해 music-lead에게 넘기고, music-lead가 음악팀·영상팀(총괄 AI를 거쳐)으로 나눠요. 가수 이름·모습·설정은 CEO가 확정해요. 2027-01-02 CEO 결정으로 지금은 솔로 새결·리솔 2명만 먼저 진행하고, 3인조 직진·반디와 그 매니저 2명(manager-male-trio·manager-female-trio)은 보관이에요(파일은 지우지 않고 그대로 둬요).
 - 완성 영상 점검: 제미나이 완성 영상이 드라이브에 올라오면 dialogue-checker가 .claude/tools/video_check.py로 대사(받아쓰기)·장면·자막·숫자·길이·음량을 대본과 맞춰 보고 → 고칠 곳은 총괄 AI가 제미나이 수정 요청으로 정리 → legal-reviewer → 업로드
 - 움직이는 장면(2027-01-01 CEO 요청): 쇼츠·롱폼·틱톡 모두 캐릭터가 서서 차례로 설명하는 브리핑식이 아니라, 주제를 직접 겪고 실수하고 고치며 주고받는 이야기로 써요. 기준과 예시는 .claude/style/scene-direction.md예요.
 - 제목(2027-01-01 CEO 요청): 모든 채널 제목과 썸네일 문구는 title-writer가 숫자·반전·손해 경고·궁금증으로 관심을 끌게 쓰되, 내용에 없는 약속이나 과장은 쓰지 않아요.
