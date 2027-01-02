@@ -21,6 +21,7 @@
 | 팀장 | game-lead | 게임(game-planner·developer·artist·tester) 팀장: 일 나누기·동시 투입 판단, 기준 확인, 법률 검토로 넘기기, 진행 보고(2027-01-02 신설) |
 | 팀장 | drama-lead | 드라마(drama-planner·asset·storyboard·editor) 팀장: 일 나누기·동시 투입 판단, 기준 확인, 법률 검토로 넘기기, 진행 보고(2027-01-02 신설) |
 | 팀장 | app-lead | 앱 출시·관리(app-store·app-builder·app-ops) 팀장: 일 나누기·동시 투입 판단, 기준 확인, 법률 검토로 넘기기, 진행 보고(2027-01-02 신설) |
+| 팀장 | music-lead | 음악(music-supervisor·ai-composer·ai-lyricist·ai-vocal-producer) 팀장: 영상팀 음악 요청 나누기, music-legal 점검으로 넘기기, 진행 보고(2027-01-02 신설) |
 | 팀장 | support-lead | 지원(feedback-merger·request-packager·ad-revenue·finance) 팀장: 일 나누기·동시 투입 판단, 기준 확인, 법률 검토로 넘기기, 진행 보고(2027-01-02 신설) |
 | 블로그 | researcher | 글감 5개 조사 |
 | 블로그·영상 | title-writer | 블로그·유튜브·틱톡 제목과 썸네일 문구(관심 끄는 제목, 사실 범위 안) |
@@ -52,24 +53,30 @@
 | 앱 출시·관리 | app-store | 구글 플레이 출시 준비 체크리스트, 스토어 등록정보, 개인정보처리방침·데이터 보안·등급분류 답안 초안, 그래픽 규격 |
 | 앱 출시·관리 | app-builder | 웹 게임을 안드로이드 앱(AAB)으로 포장하는 순서, 버전·대상 API 수준 관리 |
 | 앱 출시·관리 | app-ops | 출시 후 관리: 비공개 테스트 확인, 리뷰 답변 초안, 업데이트 기록, 정책 변경 확인, 지표 정리 |
+| 음악 | music-supervisor | 영상별 배경음·효과음 선정, 쓸 수 있는 출처만, 출처·라이선스 기록표(2027-01-02 신설) |
+| 음악 | ai-composer | AI 음악 도구용 곡 구조·분위기·길이 지시문, 곡 버전 기록(2027-01-02 신설) |
+| 음악 | ai-lyricist | 회사 곡·가상 가수 노래 가사, 기존 곡 따라 하기 금지(2027-01-02 신설) |
+| 음악 | ai-vocal-producer | 회사만의 가상 가수 설정·목소리 기준, 실존 가수 흉내 금지(2027-01-02 신설) |
 | 영상 점검 | dialogue-checker | 완성 영상 대사 받아쓰기·대본 대조, 장면·자막·숫자·길이·음량 점검 (.claude/tools/video_check.py) |
 | 총괄 보좌 | ops-tracker | 슬랙 [듀엣] 글과 제미나이 게시판을 읽고 주제별 단계·[완료]·다음 차례를 한 표로 정리, 읽기만 함(2027-01-02 신설) |
 | 총괄 보좌 | result-checker | 피클 수정·제미나이 완성본·버드 임시저장·업로드 결과가 요청대로 됐는지 대조해 고칠 곳만 추림, 직접 고치거나 올리지 않음(2027-01-02 신설) |
 | 작업 지원 | feedback-merger | 외부 AI 검토 의견을 주제별로 모아 바로 반영할 목록과 CEO에게 물을 것으로 정리(2027-01-02 신설) |
 | 작업 지원 | request-packager | 법률 검토를 마친 주제로 슬랙 AI별 댓글·제미나이 게시판 요청·CEO 업로드 안내 초안 정리(2027-01-02 신설) |
 | 법률검토 | legal-prechecker | legal-reviewer 앞에서 과장·미확정 제도·숫자 표기 같은 자주 걸리는 곳 1차 점검, 최종 판정은 안 함(2027-01-02 신설) |
+| 법률검토 | music-legal | 음악팀 전담 법률 점검: 저작권·AI 음악 도구 약관·플랫폼 음악 정책·목소리 흉내·유통 가능 여부, 총괄 AI 직속(2027-01-02 신설) |
 | 법률검토 | legal-reviewer | 만든 콘텐츠와 광고 수익 활동에 문제가 없는지 확인 |
 | 재정 | finance | 수익 발생 모니터링, 지출 내역 정리 |
 
 직원 파일은 모두 .claude/agents/ 폴더에 있어요. 블로그 글 한 편은 /content 업무 순서(.claude/skills/content)를 따라요.
 
 ## 일하는 순서
-- 팀장 체계(2027-01-02 CEO 요청): 총괄 AI → 팀장 → 팀 직원. 여러 직원이 이어서 하는 일은 그 팀 팀장에게 맡기면 팀장이 나누고, 기준을 확인하고, 법률 검토로 넘기고, 총괄 AI와 ops-tracker에게 진행을 보고해요. 한 직원으로 끝나는 일은 팀장 없이 바로 맡겨도 돼요. 법률검토(legal-prechecker·legal-reviewer)와 총괄 보좌(ops-tracker·result-checker)는 팀장 없이 총괄 AI가 직접 맡겨요. 법률 판단이 팀 사정에 흔들리지 않게 하려는 거예요.
+- 팀장 체계(2027-01-02 CEO 요청): 총괄 AI → 팀장 → 팀 직원. 여러 직원이 이어서 하는 일은 그 팀 팀장에게 맡기면 팀장이 나누고, 기준을 확인하고, 법률 검토로 넘기고, 총괄 AI와 ops-tracker에게 진행을 보고해요. 한 직원으로 끝나는 일은 팀장 없이 바로 맡겨도 돼요. 법률검토(legal-prechecker·legal-reviewer·music-legal)와 총괄 보좌(ops-tracker·result-checker)는 팀장 없이 총괄 AI가 직접 맡겨요. 법률 판단이 팀 사정에 흔들리지 않게 하려는 거예요.
 - 블로그 글 한 편: /content 순서 (researcher → title-writer → blog-writer → designer → publisher) → legal-reviewer
 - 영상 분량 정하기: 대본을 쓰기 전에 length-planner가 주제마다 롱폼·쇼츠·틱톡 분량 의견을 한 줄씩 내요(아침 주제 후보에 함께 붙여요). CEO가 따로 말하지 않으면 추천 분량으로 진행해요.
 - 숏폼 한 편(유튜브 쇼츠·인스타 릴스 공용, 기본 30초): shorts-planner → shorts-writer → shorts-character → shorts-editor → shorts-reviewer → legal-reviewer
 - 유튜브 롱폼 한 편(기본 5분): longform-planner → longform-writer → longform-slides(캐릭터 장면은 shorts-character) → longform-reviewer → legal-reviewer
 - 틱톡 한 편(기본 70초, 세로): 법률 검토를 마친 롱폼 대본을 tiktok이 줄여 대본·자막·캡션을 쓰고 → 장면별 제미나이 지시문은 shorts-character → legal-reviewer
+- 음악(2027-01-02 CEO 요청): 영상에 배경음·효과음·노래가 필요하면 영상팀 팀장(shorts-lead·longform-lead·channel-lead·drama-lead)이 장면표·길이·분위기·쓸 플랫폼을 총괄 AI를 거쳐 music-lead에게 넘겨요 → music-supervisor(있는 음원 고르기) 또는 ai-composer → ai-lyricist → ai-vocal-producer(새 곡) → music-legal 점검 → 영상 전체는 legal-reviewer. 출처·라이선스 기록이 없는 음악은 쓰지 않아요. 유료 음악 도구 결제, 새 서비스 가입, 음원 유통·저작권 단체 등록은 CEO가 정하고 직접 해요.
 - 완성 영상 점검: 제미나이 완성 영상이 드라이브에 올라오면 dialogue-checker가 .claude/tools/video_check.py로 대사(받아쓰기)·장면·자막·숫자·길이·음량을 대본과 맞춰 보고 → 고칠 곳은 총괄 AI가 제미나이 수정 요청으로 정리 → legal-reviewer → 업로드
 - 움직이는 장면(2027-01-01 CEO 요청): 쇼츠·롱폼·틱톡 모두 캐릭터가 서서 차례로 설명하는 브리핑식이 아니라, 주제를 직접 겪고 실수하고 고치며 주고받는 이야기로 써요. 기준과 예시는 .claude/style/scene-direction.md예요.
 - 제목(2027-01-01 CEO 요청): 모든 채널 제목과 썸네일 문구는 title-writer가 숫자·반전·손해 경고·궁금증으로 관심을 끌게 쓰되, 내용에 없는 약속이나 과장은 쓰지 않아요.
